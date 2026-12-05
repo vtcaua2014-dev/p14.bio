@@ -1,15 +1,15 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfaff"><title>p14.bio — Player 14</title>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0a0e"><title>p14.bio — Player 14</title>
 <style>
 :root{
   --accent:#7047d8;
   --accent-rgb:112,71,216;
-  --bg:#fbfaff;
-  --panel:#ffffff;
-  --panel2:#f1edfa;
-  --text:#17141c;
-  --muted:#716d79;
-  --line:rgba(23,20,28,.12);
+  --bg:#0b0a0e;
+  --panel:#151319;
+  --panel2:#211e28;
+  --text:#f7f5fb;
+  --muted:#b3aebb;
+  --line:rgba(255,255,255,.14);
   --glow:rgba(var(--accent-rgb),.1);
 }
 *{box-sizing:border-box}
@@ -27,7 +27,7 @@ nav a,.ghost,.smallbtn{color:var(--muted);border:1px solid transparent;padding:9
 nav a:hover,nav a.active,.ghost:hover,.smallbtn:hover{color:var(--text);border-color:var(--line);background:var(--panel)}
 nav a.active{color:var(--accent);background:var(--panel2);border-color:transparent}
 .hero{position:relative;padding:58px 0 46px;text-align:left;border-bottom:1px solid var(--line);animation:hero-in .5s ease both}
-.hero::after{content:"14";position:absolute;z-index:0;right:5%;top:50%;transform:translateY(-50%) rotate(4deg);width:190px;aspect-ratio:1;display:grid;place-items:center;border-radius:46% 54% 51% 49%;background:#eee9fa;color:var(--accent);font-size:6.2rem;font-weight:900;letter-spacing:-.11em;padding-right:.12em;pointer-events:none}
+.hero::after{content:"14";position:absolute;z-index:0;right:5%;top:50%;transform:translateY(-50%) rotate(4deg);width:190px;aspect-ratio:1;display:grid;place-items:center;border-radius:46% 54% 51% 49%;background:#25202f;color:var(--accent);font-size:6.2rem;font-weight:900;letter-spacing:-.11em;padding-right:.12em;pointer-events:none}
 .hero>*{position:relative;z-index:1}
 .eyebrow{display:inline-flex;gap:9px;align-items:center;color:var(--accent);border:0;background:transparent;border-radius:0;padding:0;font-size:.76rem;font-weight:750;letter-spacing:.09em;text-transform:uppercase}
 .dot{width:8px;height:8px;background:var(--accent);border-radius:50%;box-shadow:none}
@@ -48,7 +48,7 @@ button:focus-visible,a:focus-visible{outline:3px solid rgba(var(--accent-rgb),.3
 .muted{color:var(--muted);line-height:1.6;font-size:.91rem}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .card{border:1px solid var(--line);border-radius:15px;background:var(--panel);padding:18px;transition:transform .2s ease,border-color .2s ease,background .2s ease;min-width:0;box-shadow:none}
-.card:hover{transform:translateY(-2px);border-color:rgba(var(--accent-rgb),.35);background:#fff}
+.card:hover{transform:translateY(-2px);border-color:rgba(var(--accent-rgb),.35);background:var(--panel)}
 .social-card{display:flex;align-items:center;gap:13px}
 .ico{width:47px;height:47px;border-radius:13px;display:grid;place-items:center;background:var(--panel2);border:1px solid transparent;flex:none;color:var(--accent)}
 .ico svg{width:24px;height:24px;fill:currentColor}
@@ -58,16 +58,16 @@ button:focus-visible,a:focus-visible{outline:3px solid rgba(var(--accent-rgb),.3
 .social-card:hover .arrow{transform:translate(2px,-2px)}
 .app-card{display:flex;flex-direction:column;gap:14px}
 .app-top{display:flex;align-items:center;gap:13px}
-.platform{display:inline-flex;margin-top:8px;border:1px solid var(--line);border-radius:7px;padding:4px 8px;color:var(--accent);font-size:.72rem;font-weight:750;background:#fbfaff}
+.platform{display:inline-flex;margin-top:8px;border:1px solid var(--line);border-radius:7px;padding:4px 8px;color:var(--accent);font-size:.72rem;font-weight:750;background:var(--panel)}
 .app-card .btn{margin-top:auto;width:100%;background:var(--panel2);border-color:transparent;color:var(--text)}
 .app-card .btn:hover{background:#e9e2f7;border-color:transparent}
 .discord-box{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:15px}
-.avatar{width:70px;height:70px;border-radius:19px;display:grid;place-items:center;font-weight:950;font-size:1.4rem;background:var(--panel2);border:2px solid #fff;box-shadow:none;object-fit:cover;padding:0}
+.avatar{width:70px;height:70px;border-radius:19px;display:grid;place-items:center;font-weight:950;font-size:1.4rem;background:var(--panel2);border:2px solid var(--panel);box-shadow:none;object-fit:cover;padding:0}
 .status{display:inline-flex;align-items:center;gap:7px;color:var(--muted);font-size:.8rem;margin-top:7px}
 .status-dot{width:8px;height:8px;border-radius:50%;background:#818898}
 .profile-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
 .profile-actions .btn{padding:10px 13px;font-size:.84rem}
-.note{border:1px solid var(--line);background:#fff;border-radius:11px;padding:12px 14px;color:var(--muted);font-size:.82rem;line-height:1.55;margin-top:13px}
+.note{border:1px solid var(--line);background:var(--panel);border-radius:11px;padding:12px 14px;color:var(--muted);font-size:.82rem;line-height:1.55;margin-top:13px}
 .color-panel{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .swatches{display:grid;grid-template-columns:repeat(16,22px);gap:7px}
 .swatch{width:22px;height:22px;border-radius:50%;border:2px solid var(--panel);cursor:pointer;transition:transform .18s ease,outline-color .18s ease}
@@ -117,7 +117,7 @@ footer{padding:30px 0 36px;text-align:center;color:var(--muted);font-size:.8rem;
 <a class="card social-card" href="https://discord.com/oauth2/authorize?client_id=1551725681405337661&permissions=285306006&integration_type=0&scope=bot+applications.commands" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24"><path d="M19.7 5.1A18.4 18.4 0 0 0 15.2 3.7l-.6 1.2a16.6 16.6 0 0 0-5.2 0l-.6-1.2a18.4 18.4 0 0 0-4.5 1.4C1.5 9.3.7 13.4 1.1 17.4a18.5 18.5 0 0 0 5.5 2.8l1.2-2a11.8 11.8 0 0 1-1.9-.9l.5-.4c3.7 1.7 7.7 1.7 11.4 0l.5.4a12 12 0 0 1-1.9.9l1.2 2a18.5 18.5 0 0 0 5.5-2.8c.5-4.6-.8-8.6-3.4-12.3Z"/></svg></span><span><h3>ReviveChat</h3><p class="muted">Bot para Discord</p></span><span class="arrow">↗</span></a>
 <a class="card social-card" href="https://livepix.gg/player14vtcaua" target="_blank" rel="noopener"><span class="ico" style="color:#32b2a4"><svg viewBox="0 0 24 24"><path d="M12 1.5 16.3 5.8l-3.2 3.2a1.55 1.55 0 0 1-2.2 0L7.7 5.8 12 1.5Zm0 21-4.3-4.3 3.2-3.2a1.55 1.55 0 0 1 2.2 0l3.2 3.2L12 22.5ZM1.5 12l4.3-4.3 3.2 3.2a1.55 1.55 0 0 1 0 2.2l-3.2 3.2L1.5 12Zm21 0-4.3 4.3-3.2-3.2a1.55 1.55 0 0 1 0-2.2l3.2-3.2 4.3 4.3Z"/></svg></span><span><h3>LivePix</h3><p class="muted">Apoie o projeto</p></span><span class="arrow">↗</span></a>
 <a class="card social-card" href="https://tiktok.me/group/ZS4jS4eRq/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24"><path d="M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM8 12a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm8 1c-1.6 0-4.8.8-4.8 2.4V19h9.6v-3.6C20.8 13.8 17.6 13 16 13ZM8 14c-2.1 0-6.3 1-6.3 3v2H10v-3.6c0-.5.2-.9.5-1.3-.9-.1-1.8-.1-2.5-.1Z"/></svg></span><span><h3>Grupo do TikTok</h3><p class="muted">Entre no grupo</p></span><span class="arrow">↗</span></a>
-<a class="card social-card" href="https://surfvt14.onrender.com" target="_blank" rel="noopener"><span class="ico" aria-hidden="true" style="background:#f5f5f5;border-color:#f5f5f5;color:#08090d"><svg viewBox="0 0 24 24"><path d="M4 21V12.4h1.4c4.4 0 7.3-1.7 8.2-4.7a4.1 4.1 0 1 1 3.8 1.2c-1.3 4.6-5.4 7.2-11.3 7.2V21H4Z"/></svg></span><span><h3>Player14 no Render</h3><p class="muted">Jogos e mapas para jogar no navegador</p></span><span class="arrow">↗</span></a>
+<a class="card social-card" href="https://surfvt14.onrender.com" target="_blank" rel="noopener"><span class="ico" aria-hidden="true" style="background:#151319;border-color:#151319;color:#ffffff"><svg viewBox="0 0 24 24"><path d="M4 21V12.4h1.4c4.4 0 7.3-1.7 8.2-4.7a4.1 4.1 0 1 1 3.8 1.2c-1.3 4.6-5.4 7.2-11.3 7.2V21H4Z"/></svg></span><span><h3>Player14 no Render</h3><p class="muted">Jogos e mapas para jogar no navegador</p></span><span class="arrow">↗</span></a>
 </div></section>
 <section class="section"><div class="section-head"><div><div class="kicker">Discord</div><h2>Meu perfil</h2></div></div><div class="card"><div class="discord-box"><img class="avatar" src="/p14-avatar.png" alt="Logotipo Player14" width="70" height="70"><div><h3 style="font-size:1.15rem">player14sbs</h3><p class="muted">Criador do Player14 · pode falar comigo por lá.</p></div></div><div class="profile-actions"><a class="btn" href="https://discord.com/users/1518259627731456257" target="_blank" rel="noopener">Abrir perfil ↗</a><button class="btn secondary" id="copy-id">Copiar ID do Discord</button></div></div></section>
 <section class="section"><div class="section-head"><div><div class="kicker">Aparência</div><h2>Escolha uma cor</h2></div><span class="muted">Mude o destaque quando quiser</span></div><div class="card"><div class="color-panel"><div class="swatches" id="swatches" aria-label="Escolher cor de destaque"></div><span class="muted" id="color-label">Roxo</span></div></div></section>
